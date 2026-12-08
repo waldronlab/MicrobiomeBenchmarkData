@@ -1,0 +1,242 @@
+Warning messages:
+1: package 'GenomicRanges' was built under R version 4.6.1 
+2: package 'SingleCellExperiment' was built under R version 4.6.1 
+3: package 'Biostrings' was built under R version 4.6.1 
+curatedMetagenomicData 3.99.0 studies: 126 
+
+Not in cMD: SuezJ_2018 
+
+Relevant columns:
+ [1] "anti_ccp_antibody"                           
+ [2] "antibiotics_current_use"                     
+ [3] "antibiotics_family"                          
+ [4] "ART_treatment_duration"                      
+ [5] "body_site"                                   
+ [6] "body_site_details"                           
+ [7] "body_site_details_ontology_term_id"          
+ [8] "body_site_ontology_term_id"                  
+ [9] "body_subsite"                                
+[10] "born_method"                                 
+[11] "breastfeeding_duration"                      
+[12] "disease"                                     
+[13] "disease_details"                             
+[14] "disease_details_ontology_term_id"            
+[15] "disease_location"                            
+[16] "disease_ontology_term_id"                    
+[17] "disease_response_orr"                        
+[18] "disease_response_os"                         
+[19] "disease_response_os_unit"                    
+[20] "disease_response_pfs"                        
+[21] "disease_response_pfs_month"                  
+[22] "disease_response_recist"                     
+[23] "disease_response_recist_ontology_term_id"    
+[24] "disease_stage"                               
+[25] "disease_subtype"                             
+[26] "feeding_practice"                            
+[27] "neonatal_delivery_procedure"                 
+[28] "neonatal_delivery_procedure_ontology_term_id"
+[29] "neonatal_feeding_method"                     
+[30] "prescribed_treatment"                        
+[31] "responsive_to_treatment"                     
+[32] "treatment"                                   
+[33] "treatment_ontology_term_id"                  
+[34] "treatments"                                  
+
+== PallejaA_2018 n = 57 
+   antibiotics_current_use : No=12; Yes=45 
+   antibiotics_family : meropenem;vancomycin;gentamicin=45; none=12 
+   treatment : meropenem;vancomycin;gentamicin=45; none=12 
+   disease : healthy=57 
+   body_site : feces=57 
+   days_from_first_collection : 0=12; 180=12; 4=9; 42=12; 8=12 
+
+== VincentC_2016 n = 229 
+   antibiotics_current_use : No=37; Yes=192 
+   disease : Abdominal Hernia=2; Cellulitis=6; Clostridium difficile Infection=14; Clostridium difficile Infection,Cellulitis=2; Clostridium difficile Infection,Osteoarthritis=1; Clostridium difficile Infection,Pneumonia=15; Clostridium difficile Infection,Ureterolithiasis=1; Gangrene=1; Healthy=182; Osteoarthritis=1; Pneumonia=4 
+   body_site : feces=229 
+
+== BackhedF_2015 n = 400 
+   antibiotics_current_use : No=234; Not applicable=118; Yes=48 
+   neonatal_feeding_method : Exclusively Breastfeeding=128; Exclusively Breastfeeding;Mixed Feeding=16; Exclusively Formula Feeding=11; Mixed Feeding=36; No Breastfeeding=77; Not applicable=132 
+   neonatal_delivery_procedure : Cesarean Section=45; Not applicable=118; Vaginal Delivery=237 
+   disease : Healthy=400 
+   body_site : feces=400 
+
+== OhJ_2014 n = 291 
+   disease : Healthy=291 
+   body_site : skin epidermis=291 
+
+== RaymondF_2016 n = 72 
+   antibiotics_current_use : No=36; Yes=36 
+   treatment : Cephalosporin Antibiotic=36; Not applicable=36 
+   disease : Healthy=72 
+   body_site : feces=72 
+   days_from_first_collection : 0=24; 7=24; 90=24 
+
+== YassourM_2016 n = 36 
+   disease : Healthy=36 
+   body_site : feces=36 
+   days_from_first_collection : 0=16; 730=20 
+
+== AsnicarF_2017 n = 24 
+   disease : Healthy=24 
+   body_site : feces=16; milk=8 
+
+== ChuDM_2017 n = 86 
+   antibiotics_current_use : No=5; Not applicable=72; Yes=9 
+   treatment : Not applicable=79; Penicillin Antibiotic=1; Penicillin Antibiotic,Aminoglycoside Antibiotic=4; Penicillin Antibiotic,Lincomycin=2 
+   neonatal_feeding_method : Exclusively Breastfeeding=32; Exclusively Formula Feeding=6; Mixed Feeding=26; Not applicable=22 
+   neonatal_delivery_procedure : Cesarean Section=19; Vaginal Delivery=67 
+   disease : Chorioamnionitis=3; Gestational Diabetes=3; Gestational Diabetes,Preeclampsia=3; Healthy=75; Preeclampsia=2 
+   body_site : feces=65; oral cavity=21 
+   days_from_first_collection : 0=25; 42=59; Not applicable=2 
+
+== HMP_2012 n = 748 
+   disease : Healthy=748 
+   body_site : feces=147; nasal cavity=93; oral cavity=414; skin epidermis=27; vagina=67 
+
+== ShaoY_2019 n = 1644 
+   antibiotics_current_use : No=1122; Not applicable=211; Yes=311 
+   neonatal_delivery_procedure : Elective Cesarean Delivery=598; Emergency Cesarean Delivery=184; Vaginal Delivery=862 
+   disease : Healthy=1644 
+   body_site : feces=1644 
+
+== BrooksB_2017 n = 408 
+   neonatal_delivery_procedure : Cesarean Section=278; Not applicable=5; Vaginal Delivery=125 
+   disease : Healthy=5; Preterm Birth=403 
+   body_site : feces=408 
+
+== OlmMR_2017 n = 45 
+   antibiotics_current_use : Yes=45 
+   treatment : Penicillin Antibiotic,Aminoglycoside Antibiotic=45 
+   neonatal_delivery_procedure : Vaginal Delivery=45 
+   disease : Preterm Birth=45 
+   body_site : feces=37; oral cavity=4; skin epidermis=4 
+
+== KosticAD_2015 n = 120 
+   neonatal_feeding_method : Exclusively Breastfeeding=23; Mixed Feeding=97 
+   neonatal_delivery_procedure : Cesarean Section=4; Vaginal Delivery=116 
+   disease : Healthy;Type 1 Diabetes Mellitus=89; Type 1 Diabetes Mellitus=31 
+   body_site : feces=120 
+
+== HMP_2019_ibdmdb n = 1627 
+   antibiotics_current_use : No=1462; Yes=165 
+   disease : Healthy=426; Inflammatory Bowel Disease;Crohn Disease=748; Inflammatory Bowel Disease;Ulcerative Colitis=453 
+   body_site : feces=1627 
+
+== FerrettiP_2018 n = 214 
+   neonatal_feeding_method : Exclusively Breastfeeding=129; Exclusively Breastfeeding;Mixed Feeding=5; Not applicable=80 
+   disease : Healthy=214 
+   body_site : feces=118; oral cavity=62; skin epidermis=15; vagina=19 
+   body_site_details : chest=15; dorsum of tongue=62; Not applicable=118; vagina orifice=19 
+
+== YassourM_2018 n = 271 
+   neonatal_feeding_method : Exclusively Breastfeeding=95; Mixed Feeding=56; Not applicable=120 
+   neonatal_delivery_procedure : Cesarean Section=22; Not applicable=116; Vaginal Delivery=133 
+   disease : Healthy=271 
+   body_site : feces=271 
+   days_from_first_collection : 0=69; 14=32; 167=31; 30=32; 60=33; 77=43; 90=31 
+
+== LiSS_2016 n = 55 
+   antibiotics_current_use : No=55 
+   disease : Healthy=5; Metabolic Syndrome=10; Metabolic Syndrome,Fecal Microbiota Transplantation=40 
+   body_site : feces=55 
+   days_from_first_collection : 0=10; 14=10; 2=10; 42=10; 84=10; Not applicable=5 
+
+== HeQ_2017 n = 122 
+   disease : healthy=53; IBD=49 
+   body_site : feces=122 
+
+Studies with non-missing feeding_practice:
+
+Valles-ColomerM_2023_a 
+                    56 
+
+neonatal_feeding_method by study:
+                
+                 Exclusively Breastfeeding
+  BackhedF_2015                        128
+  ChuDM_2017                            32
+  FerrettiP_2018                       129
+  KosticAD_2015                         23
+  YassourM_2018                         95
+                
+                 Exclusively Breastfeeding;Mixed Feeding
+  BackhedF_2015                                       16
+  ChuDM_2017                                           0
+  FerrettiP_2018                                       5
+  KosticAD_2015                                        0
+  YassourM_2018                                        0
+                
+                 Exclusively Formula Feeding Mixed Feeding No Breastfeeding
+  BackhedF_2015                           11            36               77
+  ChuDM_2017                               6            26                0
+  FerrettiP_2018                           0             0                0
+  KosticAD_2015                            0            97                0
+  YassourM_2018                            0            56                0
+                
+                 Not applicable
+  BackhedF_2015             132
+  ChuDM_2017                 22
+  FerrettiP_2018             80
+  KosticAD_2015               0
+  YassourM_2018             120
+
+Studies with C. difficile, BV, periodontitis, CF, H. pylori or UTI labels:
+
+BommanaS_2023  GhensiP_2019  IaniroG_2022     ShiB_2015 VincentC_2016 
+           39            56            94            48            33 
+
+Skin samples, body_site_details by study:
+                
+                 chest elbow left ear retroauricular region right ear <NA>
+  ChngKR_2016        0     0        0                     0         0   78
+  FerrettiP_2018    15     0        0                     0         0    0
+  HMP_2012           0     0        0                    27         0    0
+  OhJ_2014           0     0        0                     0         0  291
+  OlmMR_2017         0     0        0                     0         0    4
+  TettAJ_2016        0    41       22                     0        26    0
+
+R version 4.6.0 Patched (2026-05-01 r89994)
+Platform: aarch64-apple-darwin23
+Running under: macOS Tahoe 26.6.2
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US/en_US/en_US/C/en_US/en_US
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] curatedMetagenomicData_3.99.0   TreeSummarizedExperiment_2.21.0
+ [3] Biostrings_2.81.5               XVector_0.53.0                 
+ [5] SingleCellExperiment_1.35.2     SummarizedExperiment_1.43.0    
+ [7] Biobase_2.73.1                  GenomicRanges_1.65.1           
+ [9] Seqinfo_1.3.0                   IRanges_2.47.2                 
+[11] S4Vectors_0.51.5                BiocGenerics_0.59.10           
+[13] generics_0.1.4                  MatrixGenerics_1.25.0          
+[15] matrixStats_1.5.0              
+
+loaded via a namespace (and not attached):
+ [1] yulab.utils_0.2.4   rappdirs_0.3.4      tidyr_1.3.2        
+ [4] SparseArray_1.13.2  stringi_1.8.9       lattice_0.22-9     
+ [7] digest_0.6.39       magrittr_2.0.5      grid_4.6.0         
+[10] jsonlite_2.0.0      Matrix_1.7-6        ape_5.8-1          
+[13] purrr_1.2.2         codetools_0.2-20    lazyeval_0.2.3     
+[16] abind_1.4-8         cli_3.6.6           rlang_1.3.0        
+[19] crayon_1.5.3        tidytree_0.4.8      DelayedArray_0.39.3
+[22] S4Arrays_1.13.0     tools_4.6.0         parallel_4.6.0     
+[25] BiocParallel_1.47.0 dplyr_1.2.1         vctrs_0.7.3        
+[28] R6_2.6.1            lifecycle_1.0.5     stringr_1.6.0      
+[31] fs_2.1.0            treeio_1.37.0       pkgconfig_2.0.3    
+[34] pillar_1.11.1       glue_1.8.1          Rcpp_1.1.2         
+[37] tibble_3.3.1        tidyselect_1.2.1    nlme_3.1-170       
+[40] compiler_4.6.0     

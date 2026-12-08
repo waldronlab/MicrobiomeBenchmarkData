@@ -37,10 +37,10 @@ the sequencing samples.
    This is the same source that MetaCurator's `discover` step screens with an LLM
    (https://github.com/seandavi/metacurator). It found several leads that Gemini
    missed, including shotgun stool spike-in titrations.
-3. **curatedMetagenomicData metadata check** (`cmd-metadata-check.R`, run against
+3. **curatedMetagenomicData metadata check** (`cmd-metadata-check.R`, output and sessionInfo in `cmd-metadata-check.Rout`, run against
    cMD 3.99.0 `sampleMetadata`). This looked for existing studies with antibiotic,
    C. difficile, bacterial vaginosis, periodontitis, skin-subsite and infant-feeding
-   annotations.
+   annotations. Re-running it also found TettAJ_2016 skin samples annotated by subsite (ear vs elbow).
 4. **Verification by three parallel agents**, one each for 16S quantitative,
    shotgun quantitative and biological knowledge. They used the ENA portal API,
    BioSample records, NCBI E-utilities, Europe PMC full text and supplements, and
